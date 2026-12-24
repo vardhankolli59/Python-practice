@@ -1,2 +1,2 @@
-print("Hello world")
+print("Hello worl")
 print("my Name is vardhan")
